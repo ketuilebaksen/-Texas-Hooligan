@@ -76,7 +76,7 @@
   "kenburns": true,
   "music_trim_db": -4,
   "gfx": {
-    "on": false,
+    "on": true,
     "family": "slab",
     "font": "anton",
     "side": "right",
@@ -91,7 +91,9 @@
       "title",
       "player",
       "stat",
+      "score",
       "punch"
-    ]
+    ],
+    "placement": "vary"
   }
 }
